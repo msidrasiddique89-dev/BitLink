@@ -8,7 +8,7 @@ BitLinks is a full-stack web application designed to turn long, complex URLs int
 
 ## 📸 Screenshots
 
-![Home screen](./public/home.png)
+![Home screen](./lib/home.png)
  
 
 ## ✨ Key Features
