@@ -29,7 +29,7 @@ BitLinks is a full-stack web application designed to turn long, complex URLs int
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/aiyu-dev/BitLinks.git
+git clone https://github.com/msidrasiddique89-dev/BitLinks.git
 ```
 
 2. Go into the project folder:
@@ -68,9 +68,9 @@ This project was built as part of my learning journey, following the tutorial by
 
 ## 👩‍💻 Author
 
-*Ayesha Shahzad*
-Frontend Developer | Computer Science Student
+*Sidra Siddique*
+Web Developer | Computer Science Student
 
-- GitHub: [aiyu-dev](https://github.com/aiyu-dev)
+- GitHub:https://github.com/msidrasiddique89-dev
 
 ⭐ If you like this project, consider giving it a star!
